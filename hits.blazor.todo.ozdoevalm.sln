@@ -1,14 +1,9 @@
+﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36511.14 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "hits.blazor.todo.ozdoevalm.AppHost", "hits.blazor.todo.ozdoevalm.AppHost\hits.blazor.todo.ozdoevalm.AppHost.csproj", "{90D86BDD-25E0-4664-B308-0170B07F59A7}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "hits.blazor.todo.ozdoevalm.ServiceDefaults", "hits.blazor.todo.ozdoevalm.ServiceDefaults\hits.blazor.todo.ozdoevalm.ServiceDefaults.csproj", "{55341CEA-DF60-2937-B5CF-0C28F79A8022}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "hits.blazor.todo.ozdoevalm.ApiService", "hits.blazor.todo.ozdoevalm.ApiService\hits.blazor.todo.ozdoevalm.ApiService.csproj", "{3548D603-51CB-7C86-7402-E52701DACF0F}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "hits.blazor.todo.ozdoevalm.Web", "hits.blazor.todo.ozdoevalm.Web\hits.blazor.todo.ozdoevalm.Web.csproj", "{AAAA1D12-C7A9-BAD5-40A2-ECB06A25D721}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TodoServerApp", "TodoServerApp\TodoServerApp.csproj", "{A07CD7BB-DA13-488F-84FC-C11AFACF914B}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -16,27 +11,15 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{90D86BDD-25E0-4664-B308-0170B07F59A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{90D86BDD-25E0-4664-B308-0170B07F59A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{90D86BDD-25E0-4664-B308-0170B07F59A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{90D86BDD-25E0-4664-B308-0170B07F59A7}.Release|Any CPU.Build.0 = Release|Any CPU
-		{55341CEA-DF60-2937-B5CF-0C28F79A8022}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{55341CEA-DF60-2937-B5CF-0C28F79A8022}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{55341CEA-DF60-2937-B5CF-0C28F79A8022}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{55341CEA-DF60-2937-B5CF-0C28F79A8022}.Release|Any CPU.Build.0 = Release|Any CPU
-		{3548D603-51CB-7C86-7402-E52701DACF0F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{3548D603-51CB-7C86-7402-E52701DACF0F}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{3548D603-51CB-7C86-7402-E52701DACF0F}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{3548D603-51CB-7C86-7402-E52701DACF0F}.Release|Any CPU.Build.0 = Release|Any CPU
-		{AAAA1D12-C7A9-BAD5-40A2-ECB06A25D721}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{AAAA1D12-C7A9-BAD5-40A2-ECB06A25D721}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{AAAA1D12-C7A9-BAD5-40A2-ECB06A25D721}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{AAAA1D12-C7A9-BAD5-40A2-ECB06A25D721}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A07CD7BB-DA13-488F-84FC-C11AFACF914B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A07CD7BB-DA13-488F-84FC-C11AFACF914B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A07CD7BB-DA13-488F-84FC-C11AFACF914B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A07CD7BB-DA13-488F-84FC-C11AFACF914B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {A123B159-864D-4F5A-8EB2-9DA7688619CE}
+		SolutionGuid = {4309B6D9-4DDA-4CEC-A69D-5D323430FADD}
 	EndGlobalSection
 EndGlobal
