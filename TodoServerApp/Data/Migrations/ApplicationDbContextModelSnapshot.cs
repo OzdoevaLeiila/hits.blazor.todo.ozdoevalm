@@ -232,12 +232,14 @@ namespace TodoServerApp.Migrations
                         .HasColumnType("datetime2");
 
                     b.Property<string>("Description")
+                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<DateTime>("FinishDate")
                         .HasColumnType("datetime2");
 
                     b.Property<string>("Title")
+                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.HasKey("Id");
@@ -248,7 +250,7 @@ namespace TodoServerApp.Migrations
                         new
                         {
                             Id = 1,
-                            CreatedDate = new DateTime(2026, 12, 16, 22, 27, 26, 218, DateTimeKind.Local).AddTicks(608),
+                            CreatedDate = new DateTime(2026, 12, 17, 1, 12, 53, 660, DateTimeKind.Local).AddTicks(3581),
                             Description = "Описание задачи 1",
                             FinishDate = new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Title = "Задача 1"
@@ -256,7 +258,7 @@ namespace TodoServerApp.Migrations
                         new
                         {
                             Id = 2,
-                            CreatedDate = new DateTime(2026, 12, 16, 22, 27, 26, 218, DateTimeKind.Local).AddTicks(631),
+                            CreatedDate = new DateTime(2026, 12, 17, 1, 12, 53, 660, DateTimeKind.Local).AddTicks(3613),
                             Description = "Описание задачи 2",
                             FinishDate = new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Title = "Задача 2"
@@ -264,7 +266,7 @@ namespace TodoServerApp.Migrations
                         new
                         {
                             Id = 3,
-                            CreatedDate = new DateTime(2026, 12, 16, 22, 27, 26, 218, DateTimeKind.Local).AddTicks(634),
+                            CreatedDate = new DateTime(2026, 12, 17, 1, 12, 53, 660, DateTimeKind.Local).AddTicks(3616),
                             Description = "Описание задачи 3",
                             FinishDate = new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Title = "Задача 3"
@@ -272,7 +274,7 @@ namespace TodoServerApp.Migrations
                         new
                         {
                             Id = 4,
-                            CreatedDate = new DateTime(2026, 12, 16, 22, 27, 26, 218, DateTimeKind.Local).AddTicks(636),
+                            CreatedDate = new DateTime(2026, 12, 17, 1, 12, 53, 660, DateTimeKind.Local).AddTicks(3619),
                             Description = "Описание задачи 4",
                             FinishDate = new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Title = "Задача 4"

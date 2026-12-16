@@ -1,0 +1,65 @@
+﻿@page "/tasks/add"
+@page "/tasks/{Id:int}"
+@using TodoServerApp.Data.Services
+
+@inject IDataService data
+@inject NavigationManager navigate
+
+
+<EditForm Model="TaskItem" FormName="TaskForm" OnValidSubmit="ValidSubmit">
+    <DataAnnotationsValidator/>
+    <ValidationSummary/>
+
+    <h2>Новая задача</h2>
+    <InputNumber @bind-Value="TaskItem.Id" hidden />
+    <div class="form-group d-flex justify-content-between m-2">
+        <label class="col-from-label col-3">Заголовок</label>
+        <InputText @bind-Value="TaskItem.Title" class="form-control" />
+        <ValidationMessage For="() => TaskItem.Title" />
+    </div>
+    <div class="form-group d-flex justify-content-between m-2">
+        <label class="col-from-label col-3">Описание</label>
+        <InputTextArea @bind-Value="TaskItem.Description" class="form-control" />
+        <ValidationMessage For="() => TaskItem.Description" />
+    </div>
+    <div class="form-group d-flex justify-content-between m-2">
+        <label class="col-from-label col-3">Дата окончания</label>
+        <InputDate @bind-Value="TaskItem.FinishDate" class="form-control" />
+        <ValidationMessage For="() => TaskItem.FinishDate" />
+    </div>
+    <div class="btn-group">
+        <button class="btn btn-primary m-2" type="submit">Сохранить</button>
+        <a class="btn btn-primary m-2" href="/">Отмена</a>
+    </div>
+</EditForm>
+
+
+
+
+@code {
+    [Parameter]
+    public int Id { get; set; }
+
+    [SupplyParameterFromForm]
+    TaskItem TaskItem { get; set; } = new();
+
+    protected override async Task OnInittializedAsync()
+    {
+        await base.OnInittializedAsync();
+        if (Id != 0)
+        {
+            var src = await Data.GetTaskAsync(Id);
+            TaskItem.Id = src.Id;
+            TaskItem.Title = src.Title;
+            TaskItem.Description = src.Descriotion;
+            TaskItem.FinishDate = src.FinishDate;
+        }
+        
+    }
+
+    async Task ValidSubmit()
+    {
+        await data.SaveAsync(TaskItem!);
+        navigate.NavigateTo("/");
+    }
+}
